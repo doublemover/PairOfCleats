@@ -7,7 +7,7 @@ description = "Terminal UI supervisor client for PairOfCleats"
 license = "MIT"
 
 [dependencies]
-anyhow = "=1.0.104"
+anyhow = "=1.0.105"
 crossterm = "=0.29.0"
 ratatui = "=0.30.2"
 serde = { version = "=1.0.229", features = ["derive"] }
